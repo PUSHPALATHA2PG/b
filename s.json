@@ -1,0 +1,51 @@
+[
+  {
+    "id": 102,
+    "name": "Bob Johnson",
+    "email": "bob.johnson@example.com",
+    "isActive": false,
+    "role": "User"
+  },
+  {
+    "id": 103,
+    "name": "Carol White",
+    "email": "carol.white@example.com",
+    "isActive": true,
+    "role": "Moderator"
+  },
+  {
+    "id": 104,
+    "name": "David Brown",
+    "email": "david.brown@example.com",
+    "isActive": true,
+    "role": "Administrator"
+  },
+  {
+    "id": 105,
+    "name": "Emma Davis",
+    "email": "emma.davis@example.com",
+    "isActive": false,
+    "role": "User"
+  },
+  {
+    "id": 106,
+    "name": "Frank Miller",
+    "email": "frank.miller@example.com",
+    "isActive": true,
+    "role": "User"
+  },
+  {
+    "id": 107,
+    "name": "Grace Wilson",
+    "email": "grace.wilson@example.com",
+    "isActive": false,
+    "role": "Moderator"
+  },
+  {
+    "id": 108,
+    "name": "Henry Moore",
+    "email": "henry.moore@example.com",
+    "isActive": true,
+    "role": "Administrator"
+  }
+]
